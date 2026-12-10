@@ -57,7 +57,8 @@ Hey, I'm **Aberu** — an Android & cross-platform engineer with a systems minds
   elsewhere ↗
   <a href="https://github.com/4beru?tab=repositories">repos</a> ·
   <a href="https://aberu.site">about me</a> ·
-  <a href="https://blog.aberu.site">blog</a>
+  <a href="https://blog.aberu.site">blog</a> ·
+  <img src="https://komarev.com/ghpvc/?username=4beru&color=blueviolet" alt="profile views" align="absmiddle" />
 </p>
 
 ---
@@ -82,3 +83,4 @@ I choose tools by the problem, not the hype — which is why my history moves na
     alt="GitHub Trophies"
   />
 </p>
+
